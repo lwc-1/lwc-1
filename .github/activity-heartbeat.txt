@@ -1,4 +1,4 @@
 date=2027-01-02
 target=4
-completed=3
-updated_at=2027-01-02T01:29:05+08:00
+completed=4
+updated_at=2027-01-02T02:13:07+08:00
